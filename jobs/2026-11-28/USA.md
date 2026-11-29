@@ -1,9 +1,11 @@
 # USA: data jobs found on 2026-11-28
 
-**27 jobs** · newest first · times in America/Los_Angeles
+**29 jobs** · newest first · times in America/Los_Angeles
 
 | Posted | Title | Company | Location | Work Type | Experience | Skills | Source | Apply |
 |---|---|---|---|---|---|---|---|---|
+| Nov 28, 06:25 AM | Senior Architect, Data Engineering | West Monroe Partners | Chicago, Cook County | Not specified | Not specified | Snowflake, Databricks | adzuna | [Apply](https://www.adzuna.com/details/5982051515?utm_medium=api&utm_source=354e2fff) |
+| Nov 28, 06:25 AM | Senior Architect, Data Engineering | West Monroe Partners | Dallas, Texas | Not specified | Not specified | Snowflake, Databricks | adzuna | [Apply](https://www.adzuna.com/details/5982051518?utm_medium=api&utm_source=354e2fff) |
 | Nov 28, 04:47 AM | Snowflake ETL Developer – Informatica | Xpedient Technologies, LLC | Bee Cave, Travis County | Not specified | Not specified | Snowflake | adzuna | [Apply](https://www.adzuna.com/land/ad/5982001795?se=8K0k2Vzr8RGPKfIUkWfQjg&utm_medium=api&utm_source=354e2fff&v=C10722F4C6DB1A5D67E6C526B1A600766B302581) |
 | Nov 28, 04:00 AM | Wire Data Engineer | PDS Defense | Fort Worth, Tarrant County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/5981944206?utm_medium=api&utm_source=354e2fff) |
 | Nov 28, 04:00 AM | Wire Data Engineer | PDS Tech Commercial | Fort Worth, Tarrant County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/5981944243?utm_medium=api&utm_source=354e2fff) |
