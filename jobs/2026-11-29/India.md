@@ -1,9 +1,10 @@
 # India: data jobs found on 2026-11-29
 
-**37 jobs** · newest first · times in America/Los_Angeles
+**38 jobs** · newest first · times in America/Los_Angeles
 
 | Posted | Title | Company | Location | Work Type | Experience | Skills | Source | Apply |
 |---|---|---|---|---|---|---|---|---|
+| Nov 29, 09:02 PM | Data & Analytics Engineer | Ramboll | Chennai, , India | Not specified | Not specified | SQL | smartrecruiters | [Apply](https://jobs.smartrecruiters.com/Ramboll3/744000164224569-data-analytics-engineer) |
 | Nov 29, 02:40 PM | Sr. AI Data Engineer | Alteryx | Bangalore, Karnataka | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/5982738639?utm_medium=api&utm_source=354e2fff) |
 | Nov 29, 02:39 PM | Data Engineer | Accenture | India | Not specified | Not specified | Snowflake | adzuna | [Apply](https://www.adzuna.in/details/5982737443?utm_medium=api&utm_source=354e2fff) |
 | Nov 29, 02:38 PM | Data Engineer | Thermo Fisher Scientific | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/5982736891?utm_medium=api&utm_source=354e2fff) |

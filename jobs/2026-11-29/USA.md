@@ -1,9 +1,10 @@
 # USA: data jobs found on 2026-11-29
 
-**15 jobs** · newest first · times in America/Los_Angeles
+**16 jobs** · newest first · times in America/Los_Angeles
 
 | Posted | Title | Company | Location | Work Type | Experience | Skills | Source | Apply |
 |---|---|---|---|---|---|---|---|---|
+| Nov 29, 04:49 PM | GTM Data Analytics Engineer | Together AI | San Francisco | Hybrid | 1+ yrs | SQL, Python, dbt, Snowflake | greenhouse | [Apply](https://job-boards.greenhouse.io/togetherai/jobs/5309022007) |
 | Nov 29, 04:49 AM | Oracle GoldenGate Administrator / Data Engineer | Q1 Technologies, Inc | Aurora, Kane County | Not specified | Not specified | SQL, Azure, GCP | adzuna | [Apply](https://www.adzuna.com/land/ad/5982771899?se=cgvQHFHs8RGzvojE_ilv5g&utm_medium=api&utm_source=354e2fff&v=74B3515EE14C31A650864C9781E1263E27C273F6) |
 | Nov 29, 04:48 AM | Senior Talend Data Engineer | eTeam Inc. | Atlanta, Fulton County | Hybrid | Not specified | SQL, Snowflake | adzuna | [Apply](https://www.adzuna.com/land/ad/5982769592?se=cgvQHFHs8RGzvojE_ilv5g&utm_medium=api&utm_source=354e2fff&v=B3E7ECBB85BF09AF1B0B2C0FACDC847B939C1F01) |
 | Nov 29, 04:00 AM | Data Engineer | Synechron | Charlotte, Mecklenburg County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/5982731872?utm_medium=api&utm_source=354e2fff) |
