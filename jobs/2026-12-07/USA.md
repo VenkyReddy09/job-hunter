@@ -1,9 +1,11 @@
 # USA: data jobs found on 2026-12-07
 
-**38 jobs** · newest first · times in America/Los_Angeles
+**40 jobs** · newest first · times in America/Los_Angeles
 
 | Posted | Title | Company | Location | Work Type | Experience | Skills | Source | Apply |
 |---|---|---|---|---|---|---|---|---|
+| Dec 07, 02:40 PM | Data Engineer (1042) - Data Enablement - DataSF, Office of City Administrator | City and County of San Francisco | San Francisco, CA, United States | Hybrid | Not specified | SQL, Python, dbt, Snowflake | smartrecruiters | [Apply](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017296046-data-engineer-1042-data-enablement-datasf-office-of-city-administrator) |
+| Dec 07, 02:17 PM | Data Engineer | Solace | United States | Remote | Not specified | SQL, Python, Airflow, dbt, Snowflake, AWS, GCP, Docker, Kubernetes | ashby | [Apply](https://jobs.ashbyhq.com/Solace/c1dbfca6-6b0e-47a5-a161-2412af9cdaf3) |
 | Dec 07, 01:12 PM | Sr. Software Engineer, Data Platform | Cohere Health | United States | Not specified | 5+ yrs | SQL, Python, Airflow, dbt, Snowflake, Databricks, Kafka, AWS | greenhouse | [Apply](https://job-boards.greenhouse.io/coherehealth/jobs/8227706003) |
 | Dec 07, 11:58 AM | Analytics Engineer, Strategic Finance | Whop | Palo Alto, CA | Onsite | 3+ yrs | SQL, Python, dbt, Snowflake, BigQuery, Redshift | ashby | [Apply](https://jobs.ashbyhq.com/whop/684fe395-d093-43a0-b9cf-263a2c6a709a) |
 | Dec 07, 11:19 AM | Senior Software Engineer (Data Infrastructure) | Amplitude | San Francisco  | Hybrid | 5+ yrs | Python, Spark, BigQuery, Kubernetes | ashby | [Apply](https://jobs.ashbyhq.com/amplitude/8ae9a49d-36b2-470a-be85-17ec15ef35c3) |
