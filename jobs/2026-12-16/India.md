@@ -1,9 +1,45 @@
 # India: data jobs found on 2026-12-16
 
-**34 jobs** · newest first · times in America/Los_Angeles
+**70 jobs** · newest first · times in America/Los_Angeles
 
 | Posted | Title | Company | Location | Work Type | Experience | Skills | Source | Apply |
 |---|---|---|---|---|---|---|---|---|
+| Dec 16, 02:40 PM | Senior Data Engineer | GCC India | Hyderabad, Telangana | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006956560?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:39 PM | Data Engineer | Accenture | India | Not specified | Not specified | Databricks | adzuna | [Apply](https://www.adzuna.in/details/6006955719?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:37 PM | Associate - Data Engineer - Data Warehouse Solutions | Brookfield | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006954362?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:37 PM | Data Engineer I, Business Data Technologies | Amazon | India | Not specified | Not specified | AWS | adzuna | [Apply](https://www.adzuna.in/details/6006953930?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:36 PM | Sr Data Engineering | GCC India | Hyderabad, Telangana | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006953471?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:35 PM | Databricks Engineer, Data Platform & Data Science Tooling | Magna International | India | Not specified | Not specified | Databricks | adzuna | [Apply](https://www.adzuna.in/details/6006952011?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:35 PM | Data Engineer | Brahma | Bangalore, Karnataka | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006951896?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:35 PM | Sr. Data Engineer 4B | Genpact | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006951854?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:34 PM | Data Engineer (AWSPyspark) | Zensar Technologies | Hyderabad, Telangana | Not specified | 4+ yrs | Python, Spark, PySpark, AWS | adzuna | [Apply](https://www.adzuna.in/details/6006951087?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:34 PM | DE&A - Core - Cloud Data Engineering - Informatica Cloud | Zensar Technologies | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006951083?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:33 PM | ESI AI Data Engineer | Micron | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006950390?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:33 PM | DE&A - Core - Advanced Data Engineering - Data Modeling | Zensar Technologies | Pune, Maharashtra | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006949708?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:32 PM | Data Engineer | Accenture | India | Not specified | Not specified | Snowflake | adzuna | [Apply](https://www.adzuna.in/details/6006949634?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:32 PM | Data Engineer I | American Express | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006949135?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:29 PM | Senior Data & BI Engineer | Global Payment Holding Company | Pune, Maharashtra | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006945786?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:27 PM | Data Engineer - II | GCC India | Hyderabad, Telangana | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006944092?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:26 PM | Sr Data Analytics & Reporting - Data Engineering | GCC India | Hyderabad, Telangana | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006942458?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:25 PM | Data Platform Engineer | Accenture | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006941737?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:25 PM | Data Platform Engineer | Accenture | India | Not specified | Not specified | Azure | adzuna | [Apply](https://www.adzuna.in/details/6006941695?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:25 PM | Data Engineer, Specialist (PITech- Core - Middle Office Team 1) | The Vanguard Group | Hyderabad, Telangana | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006941557?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:25 PM | Data Platform Engineer | Accenture | India | Not specified | Not specified | Python | adzuna | [Apply](https://www.adzuna.in/details/6006940646?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:24 PM | Data Engineer - Consumer | Labcorp | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006938659?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:23 PM | ETL Developer | Amex | Bangalore, Karnataka | Not specified | Not specified | Airflow | adzuna | [Apply](https://www.adzuna.in/details/6006938261?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:22 PM | Data Engineer | Accenture | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006934854?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:20 PM | DE&A - Core - Cloud Data Engineering - AWS Data Engineering | Zensar Technologies | Delhi, India | Not specified | Not specified | AWS | adzuna | [Apply](https://www.adzuna.in/details/6006931580?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:19 PM | Analyst Programmer - Production Support (Data Engineer) | Fidelity International | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006930162?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:13 PM | Data Engineer 4 | Amadeus | Bangalore, Karnataka | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006920443?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 02:12 PM | Data Engineer | Accenture | India | Not specified | Not specified | Databricks | adzuna | [Apply](https://www.adzuna.in/details/6006918906?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 01:31 PM | Data Engineer | Weekday AI | India | Not specified | Not specified | SQL, Spark, PySpark | adzuna | [Apply](https://www.adzuna.in/details/6006819877?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 01:30 PM | Data Engineer | ProArch | India | Not specified | Not specified | Azure | adzuna | [Apply](https://www.adzuna.in/details/6006819858?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 11:41 AM | Senior Data Engineering | ProofofSkill | Hyderabad, Telangana | Hybrid | 5+ yrs |  | adzuna | [Apply](https://www.adzuna.in/details/6006591403?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 11:40 AM | Azure Data Engineer | VY SYSTEMS PRIVATE LIMITED | Bangalore, Karnataka | Not specified | 4+ yrs | SQL, PySpark, Kafka, Azure | adzuna | [Apply](https://www.adzuna.in/details/6006591188?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 11:40 AM | Data Engineer | VY SYSTEMS PRIVATE LIMITED | Bangalore, Karnataka | Not specified | 4+ yrs | SQL, PySpark, Snowflake, Kafka, Azure | adzuna | [Apply](https://www.adzuna.in/details/6006591201?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 11:40 AM | GCP Data Engineer | VY SYSTEMS PRIVATE LIMITED | Hyderabad, Telangana | Hybrid | 4+ yrs | Python, PySpark, GCP, BigQuery | adzuna | [Apply](https://www.adzuna.in/details/6006591203?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 10:45 AM | Data Platform & Product Analytics Engineer | Animoca Brands | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006412509?utm_medium=api&utm_source=354e2fff) |
+| Dec 16, 10:15 AM | Data Scientist II, eCommerce Services Data engineering and Analytics | ADCI - Karnataka | Bangalore, Karnataka | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006334483?utm_medium=api&utm_source=354e2fff) |
 | Dec 16, 09:41 AM | Data Engineer | Cubic Transportation Systems | Hyderabad, Telangana | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006285917?utm_medium=api&utm_source=354e2fff) |
 | Dec 16, 07:32 AM | Data Engineer | Irth Solutions | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006130682?utm_medium=api&utm_source=354e2fff) |
 | Dec 16, 04:49 AM | Associate Data Engineer | Cargill | Bangalore, Karnataka | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6006007498?utm_medium=api&utm_source=354e2fff) |
