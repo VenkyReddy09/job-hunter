@@ -1,10 +1,15 @@
 # India: data jobs found on 2026-12-17
 
-**53 jobs** · newest first · times in America/Los_Angeles
+**60 jobs** · newest first · times in America/Los_Angeles
 
 | Posted | Title | Company | Location | Work Type | Experience | Skills | Source | Apply |
 |---|---|---|---|---|---|---|---|---|
+| Dec 18, 01:53 AM | Data Engineer-Data Platforms-AWS | IBM | Pune, Maharashtra | Hybrid | Not specified | AWS | adzuna | [Apply](https://www.adzuna.in/details/6009139556?utm_medium=api&utm_source=354e2fff) |
+| Dec 18, 01:53 AM | Power Programmer - Specialist Programmer Data Engineering (Q3-FY-27) | Infosys Limited | Bangalore, Karnataka | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6009138020?utm_medium=api&utm_source=354e2fff) |
+| Dec 18, 01:53 AM | Senior Technologist-Data Engineering-Q3 FY 26 | Infosys Limited | Bangalore, Karnataka | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6009138051?utm_medium=api&utm_source=354e2fff) |
 | Dec 17, 05:45 PM | Data Engineer (Snowflake, 5-7 yrs) | Archer | Coimbatore, Tamil Nadu | Not specified | Not specified | Snowflake | adzuna | [Apply](https://www.adzuna.in/details/6008770892?utm_medium=api&utm_source=354e2fff) |
+| Dec 17, 05:45 PM | Full Stack Engineer – Data Platform | Simplismart | Bangalore, Karnataka | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6008770815?utm_medium=api&utm_source=354e2fff) |
+| Dec 17, 04:32 PM | Data Engineer | Acme Services Private Limited | Bazargate, Mumbai | Not specified | Not specified | SQL, Python, PySpark, Azure | adzuna | [Apply](https://www.adzuna.in/details/6008695958?utm_medium=api&utm_source=354e2fff) |
 | Dec 17, 02:37 PM | Data Engineer | Barclays | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6008614938?utm_medium=api&utm_source=354e2fff) |
 | Dec 17, 02:37 PM | Data Engineer, 2 | People Inc | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6008614726?utm_medium=api&utm_source=354e2fff) |
 | Dec 17, 02:36 PM | Data Engineer | Mobility Global | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6008613851?utm_medium=api&utm_source=354e2fff) |
@@ -48,6 +53,8 @@
 | Dec 17, 04:49 AM | Data Engineer- SME | Kyndryl | Bangalore, Karnataka | Not specified | Not specified | SQL, Spark, PySpark, Databricks | adzuna | [Apply](https://www.adzuna.in/details/6007903879?utm_medium=api&utm_source=354e2fff) |
 | Dec 17, 04:48 AM | Data Engineer-Data Platforms-SnowFlake | IBM | Gurgaon, Haryana | Hybrid | Not specified | Snowflake | adzuna | [Apply](https://www.adzuna.in/details/6007903546?utm_medium=api&utm_source=354e2fff) |
 | Dec 17, 04:47 AM | Big Data Engineer | Citigroup | Chennai, Tamil Nadu | Not specified | Not specified | Spark, Kafka, Hive | adzuna | [Apply](https://www.adzuna.in/details/6007902664?utm_medium=api&utm_source=354e2fff) |
+| Dec 17, 04:46 AM | Data Scientist II, eCommerce Services Data engineering and Analytics | Amazon | Bangalore, Karnataka | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6007901764?utm_medium=api&utm_source=354e2fff) |
+| Dec 17, 02:22 AM | Data Engineer | Cognite - AI for Industry | India (Bengaluru) | Not specified | 3+ yrs | SQL, Python, Azure, GCP, Kubernetes | greenhouse | [Apply](https://job-boards.eu.greenhouse.io/cognite/jobs/5077858101) |
 | Dec 17, 01:51 AM | Data Engineer-Data Platforms-AWS | IBM | Pune, Maharashtra | Hybrid | Not specified | AWS | adzuna | [Apply](https://www.adzuna.in/details/6007657694?utm_medium=api&utm_source=354e2fff) |
 | Dec 17, 01:51 AM | Data Engineer-Data Platforms-AWS | IBM | Bangalore, Karnataka | Hybrid | Not specified | AWS | adzuna | [Apply](https://www.adzuna.in/details/6007657696?utm_medium=api&utm_source=354e2fff) |
 | Dec 17, 01:51 AM | AWS Data Engineer | Infosys Limited | Hyderabad, Telangana | Not specified | Not specified | Python, Airflow, AWS, Redshift | adzuna | [Apply](https://www.adzuna.in/details/6007657716?utm_medium=api&utm_source=354e2fff) |
