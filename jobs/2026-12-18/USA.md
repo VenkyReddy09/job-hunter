@@ -1,9 +1,10 @@
 # USA: data jobs found on 2026-12-18
 
-**49 jobs** · newest first · times in America/Los_Angeles
+**50 jobs** · newest first · times in America/Los_Angeles
 
 | Posted | Title | Company | Location | Work Type | Experience | Skills | Source | Apply |
 |---|---|---|---|---|---|---|---|---|
+| Dec 18, 12:02 PM | Data Engineer | Think of Us | Remote | Remote | Not specified | SQL, Python, PySpark, dbt, Databricks, Azure | greenhouse | [Apply](https://thinkofus.org/who-we-are/careers/job-position?gh_jid=4736218006) |
 | Dec 18, 10:36 AM | Senior Analytics Engineer, Product Analytics | Toast | Remote, US | Remote | 2+ yrs | SQL, Python, Airflow, dbt, Snowflake | greenhouse | [Apply](https://careers.toasttab.com/jobs?gh_jid=8494903) |
 | Dec 18, 09:26 AM | Spatial Data Engineer I | Esri | Redlands, CA | Not specified | 1+ yrs | SQL, Python | greenhouse | [Apply](https://www.esri.com/careers/5330537007?gh_jid=5330537007) |
 | Dec 18, 09:19 AM | Copy of Copy of Data Engineer | Jobs for Humanity | San Diego, CA, United States | Remote | Not specified | SQL, Python, AWS, Azure | smartrecruiters | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000167937934-copy-of-copy-of-data-engineer) |
