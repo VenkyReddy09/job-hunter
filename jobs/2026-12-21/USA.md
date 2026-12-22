@@ -1,9 +1,17 @@
 # USA: data jobs found on 2026-12-21
 
-**35 jobs** · newest first · times in America/Los_Angeles
+**43 jobs** · newest first · times in America/Los_Angeles
 
 | Posted | Title | Company | Location | Work Type | Experience | Skills | Source | Apply |
 |---|---|---|---|---|---|---|---|---|
+| Dec 21, 03:58 PM | Data Engineer | Ashby | Remote - US; Austin; Los Angeles; Remote - Canada; Seattle; New York; San Francisco; Vancouver; Denver; Toronto | Remote | Not specified | SQL, Python, dbt, Snowflake, AWS | ashby | [Apply](https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670) |
+| Dec 21, 02:35 PM | Senior Data Engineer | Strata Decision Technology | Chicago, IL | Not specified | Not specified | SQL, Python, dbt, Snowflake, AWS | greenhouse | [Apply](https://job-boards.greenhouse.io/stratacareers/jobs/8220944003) |
+| Dec 21, 12:49 PM | Senior Data Engineer T:0 | Airwallex | US - San Francisco | Hybrid | Not specified | SQL, Python, Airflow, dbt, Databricks, Kafka | ashby | [Apply](https://jobs.ashbyhq.com/airwallex/6f609734-5bc9-4483-bc99-475e04a2656a) |
+| Dec 21, 11:57 AM | Sr Data Engineer | Boyd Gaming | Las Vegas, , United States | Not specified | 5+ yrs | SQL, Python, dbt, Snowflake, AWS, Azure | smartrecruiters | [Apply](https://jobs.smartrecruiters.com/BoydGaming/3743990017569296-sr-data-engineer) |
+| Dec 21, 11:56 AM | Data Engineer | Resend | Americas | Remote | Not specified | SQL, Airflow, dbt, Snowflake, Databricks, BigQuery, Redshift | ashby | [Apply](https://jobs.ashbyhq.com/resend/c9e5dc2c-1382-47e9-ae30-fdf7532d3d8b) |
+| Dec 21, 11:55 AM | Senior Data Engineer | Prendio - BioProcure | Remote | Remote | 4+ yrs | SQL, Python, Airflow, dbt, Snowflake, AWS | greenhouse | [Apply](https://job-boards.greenhouse.io/prendiodbaprendiobioprocure/jobs/4562396009) |
+| Dec 21, 11:54 AM | Data Engineering Associate Consultant (Graduating Dec 2026 - Summer 2027) | CapTech Consulting | Richmond, VA, United States | Not specified | Not specified | SQL, Python, AWS, Azure, Redshift | smartrecruiters | [Apply](https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097-data-engineering-associate-consultant-graduating-dec-2026-summer-2027-) |
+| Dec 21, 11:19 AM | Analytics Engineer, Finance & Strategy | Robinhood | Menlo Park, CA | Not specified | 3+ yrs | SQL, Python, Spark, PySpark, Airflow | greenhouse | [Apply](https://boards.greenhouse.io/robinhood/jobs/8464636?t=gh_src=&gh_jid=8464636) |
 | Dec 21, 08:06 AM | Cloud Data Engineer (Azure) | Expeditors | Bellevue, WA, United States | Not specified | 2+ yrs | SQL, Python, Databricks, Azure | smartrecruiters | [Apply](https://jobs.smartrecruiters.com/Expeditors/744000168268557-cloud-data-engineer-azure-) |
 | Dec 21, 04:50 AM | Data Engineer | Balin Technologies LLC | Grand Central, Manhattan | Not specified | Not specified | Azure | adzuna | [Apply](https://www.adzuna.com/land/ad/6016110837?se=uICe9G_98RGPwfTfxmZjtg&utm_medium=api&utm_source=354e2fff&v=97C8C396E779D5014643C86840FE69B0F8DEC6F0) |
 | Dec 21, 04:46 AM | Snowflake AI/ML Data Engineer | HCL Global Systems | Rockford, Mercer County | Not specified | Not specified | SQL, Snowflake | adzuna | [Apply](https://www.adzuna.com/land/ad/6016109103?se=uICe9G_98RGPwfTfxmZjtg&utm_medium=api&utm_source=354e2fff&v=74CB950EE893D5A113256F06D95560A947DD241E) |
