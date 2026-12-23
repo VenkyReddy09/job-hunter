@@ -1,9 +1,12 @@
 # USA: data jobs found on 2026-12-23
 
-**34 jobs** · newest first · times in America/Los_Angeles
+**37 jobs** · newest first · times in America/Los_Angeles
 
 | Posted | Title | Company | Location | Work Type | Experience | Skills | Source | Apply |
 |---|---|---|---|---|---|---|---|---|
+| Dec 23, 01:30 PM | Senior Data Engineer | Real Chemistry | Water Street - New York | Hybrid | 5+ yrs | SQL, Python, dbt, Snowflake, AWS, BigQuery, Redshift | greenhouse | [Apply](https://job-boards.greenhouse.io/realchemistry/jobs/5519745008) |
+| Dec 23, 01:02 PM | Senior Analytics Engineer | Handshake | San Francisco, CA | Onsite | 5+ yrs | SQL, Airflow, dbt, BigQuery | ashby | [Apply](https://jobs.ashbyhq.com/handshake/eb3b47f7-7277-41e2-a73f-bddcd14fbbaf) |
+| Dec 23, 12:13 PM | Data Platform & Integration Engineer (Contract) | Impiricus | Remote, USA | Remote | Not specified | SQL, Python, Airflow, dbt, Snowflake, AWS, GCP | greenhouse | [Apply](https://job-boards.greenhouse.io/impiricus/jobs/5519287008) |
 | Dec 22, 08:33 PM | Sr. Data Engineer - Data Governance/Analyst | CVS Health | Hartford, Hartford County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6018090019?utm_medium=api&utm_source=354e2fff) |
 | Dec 22, 07:58 PM | Data Analytics Engineer – Snowflake & GenAI // Columbus, OH | INFO ORIGIN | Columbus, Franklin County | Not specified | Not specified | SQL, Snowflake | adzuna | [Apply](https://www.adzuna.com/details/6018079753?utm_medium=api&utm_source=354e2fff) |
 | Dec 22, 07:53 PM | Data Engineer | Harris | North Carolina, US | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6018078837?utm_medium=api&utm_source=354e2fff) |
