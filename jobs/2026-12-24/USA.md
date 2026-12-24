@@ -1,5 +1,29 @@
 # USA: data jobs found on 2026-12-24
 
-**0 jobs** · newest first · times in America/Los_Angeles
+**23 jobs** · newest first · times in America/Los_Angeles
 
-_No new jobs yet. The scraper runs every hour._
+| Posted | Title | Company | Location | Work Type | Experience | Skills | Source | Apply |
+|---|---|---|---|---|---|---|---|---|
+| Dec 24, 05:25 AM | Senior Data Engineer | Acadia Technologies, Inc. | Orchards, Clark County | Not specified | Not specified | SQL, Python | adzuna | [Apply](https://www.adzuna.com/land/ad/6020142039?se=ADyFx8n_8RGzj8cmh-uLnA&utm_medium=api&utm_source=354e2fff&v=8758170E7494E1663FE0FAEA81D773F4A152EAB1) |
+| Dec 24, 04:18 AM | Industrial Engineering Analytics Engineer | SYSTEM EDGE USA LLC | Pittsburgh, Allegheny County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/land/ad/6020070262?se=mM7hx8n_8RGVte3SUtlshw&utm_medium=api&utm_source=354e2fff&v=438893E3C629FAF97E571DB6C4B772648E7B87C0) |
+| Dec 24, 04:11 AM | Video Analytics Engineer | CRI | Sterling, Loudoun County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/land/ad/6020041093?se=mM7hx8n_8RGVte3SUtlshw&utm_medium=api&utm_source=354e2fff&v=A02DA0E525BD3B0C117D1A60DDCA24ACDEFB42A9) |
+| Dec 24, 03:12 AM | Data Engineer - Hartford, CT, Princeton, NJ, Newark, NJ, New York City, NY, Boston, MA. | TechniPros, LLC | Blue Hills, Hartford County | Not specified | Not specified | Snowflake, Databricks | adzuna | [Apply](https://www.adzuna.com/land/ad/6020008850?se=ADyFx8n_8RGzj8cmh-uLnA&utm_medium=api&utm_source=354e2fff&v=DF4559A785CE223D28D3968CD4C4BDCAE8C5EE4E) |
+| Dec 24, 03:10 AM | Data Engineer | Vaco by Highspring | Jacksonville, Duval County | Not specified | Not specified | SQL, Databricks | adzuna | [Apply](https://www.adzuna.com/land/ad/6020007446?se=ADyFx8n_8RGzj8cmh-uLnA&utm_medium=api&utm_source=354e2fff&v=6DD59FC38A2CEF9BAE6EF780269FDF501EB94C54) |
+| Dec 24, 03:09 AM | Site Reliability Engineer, Cloud Data Platform | ITBrainiac Inc | US | Hybrid | 5+ yrs | AWS, Azure | adzuna | [Apply](https://www.adzuna.com/land/ad/6020007088?se=ADyFx8n_8RGzj8cmh-uLnA&utm_medium=api&utm_source=354e2fff&v=F2DE98BEDE861F604F6D304757DC956E76683272) |
+| Dec 24, 01:40 AM | Senior Data Engineer | Charter Manufacturing | Mequon, Ozaukee County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6019984040?utm_medium=api&utm_source=354e2fff) |
+| Dec 24, 01:35 AM | Senior Analytics Engineer | Michels Corporation | Milwaukee, Milwaukee County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6019979455?utm_medium=api&utm_source=354e2fff) |
+| Dec 24, 12:43 AM | Data Engineer III | Walmart | Bentonville, Benton County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6019958820?utm_medium=api&utm_source=354e2fff) |
+| Dec 24, 12:38 AM | Data Engineer III | Walmart | Bentonville, Benton County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6019955715?utm_medium=api&utm_source=354e2fff) |
+| Dec 24, 12:37 AM | Senior Data Engineer | Walmart | Bentonville, Benton County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6019955089?utm_medium=api&utm_source=354e2fff) |
+| Dec 24, 12:31 AM | Data Engineer | TEKsystems | Boston, Suffolk County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/land/ad/6019936373?se=ADyFx8n_8RGzj8cmh-uLnA&utm_medium=api&utm_source=354e2fff&v=C28E92224CA9B10D7A356C69A954603679B310EE) |
+| Dec 24, 12:30 AM | Data Engineer | Insight Global | International, King County | Not specified | Not specified | Snowflake | adzuna | [Apply](https://www.adzuna.com/land/ad/6019930624?se=ADyFx8n_8RGzj8cmh-uLnA&utm_medium=api&utm_source=354e2fff&v=6B10A7AFB2EE9B1096CBE720B11CA0D7EE848EB3) |
+| Dec 24, 12:28 AM | Senior Data Engineer | Paramount | Grand Central, Manhattan | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/land/ad/6019921932?se=ADyFx8n_8RGzj8cmh-uLnA&utm_medium=api&utm_source=354e2fff&v=D5FB6AF85EBA26562F74A4E8CFE8508D8F1B1CB4) |
+| Dec 24, 12:20 AM | Data Infrastructure Engineer (Query Engine) | Clera | San Mateo, San Mateo County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6019888754?utm_medium=api&utm_source=354e2fff) |
+| Dec 24, 12:02 AM | ETL Developer | Bright Vision Technologies | Coppell, Dallas | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6019879470?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 10:45 PM | BI Analytics Engineer | Uline Shipping Supplies | Pleasant Prairie, Kenosha County | Not specified | Not specified | Python | adzuna | [Apply](https://www.adzuna.com/details/6019826952?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 08:04 PM | Analytics Engineer | Landmark Credit Union | Brookfield, Waukesha County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6019672557?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 07:44 PM | Data & Analytics Engineer IV | Banner Health | US | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6019665513?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 07:18 PM | Ecommerce Analytics Engineer | Jobot | San Diego, San Diego County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/land/ad/6019613852?se=mM7hx8n_8RGVte3SUtlshw&utm_medium=api&utm_source=354e2fff&v=F8ECD33DDC995B76129BCD9A5C0FB289B21131AF) |
+| Dec 23, 06:13 PM | Data Analytics Engineer | Healthtronics | Round Rock, Williamson County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6019537343?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 04:17 PM | 2026 03-04 ETL Developer / Data Architect | VISTRADA | Albany, Albany County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/land/ad/6019381168?se=pvwTyMn_8RGPf9nAr6_ACw&utm_medium=api&utm_source=354e2fff&v=F5559C34BACE40D08350E59B4D61ED6630D8E91A) |
+| Dec 23, 03:44 PM | Senior Talend ETL Developer | ITMC Systems, Inc | US | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6019316751?utm_medium=api&utm_source=354e2fff) |
