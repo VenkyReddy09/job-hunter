@@ -1,9 +1,42 @@
 # India: data jobs found on 2026-12-23
 
-**43 jobs** · newest first · times in America/Los_Angeles
+**76 jobs** · newest first · times in America/Los_Angeles
 
 | Posted | Title | Company | Location | Work Type | Experience | Skills | Source | Apply |
 |---|---|---|---|---|---|---|---|---|
+| Dec 23, 11:04 PM | Neo4j Graph Database Engineer / Data Engineer | Vrinda International | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6019247469?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 11:03 PM | Senior Data Engineer ID97634 | AgileEngine | Chinchwad, Pune | Not specified | Not specified | SQL, Python, Spark, Airflow, dbt, Snowflake, BigQuery | adzuna | [Apply](https://www.adzuna.in/details/6019247288?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 11:03 PM | Senior Data Engineer ID97634 | AgileEngine | Vileparle West, Mumbai | Not specified | Not specified | SQL, Python, Spark, Airflow, dbt, Snowflake, BigQuery | adzuna | [Apply](https://www.adzuna.in/details/6019247279?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 11:03 PM | Senior Data Engineer ID97634 | AgileEngine | Kalyan, Thane | Not specified | Not specified | SQL, Python, Spark, Airflow, dbt, Snowflake, BigQuery | adzuna | [Apply](https://www.adzuna.in/details/6019247277?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 11:03 PM | Senior Data Engineer ID97634 | AgileEngine | Malad, Baramati | Not specified | Not specified | SQL, Python, Spark, Airflow, dbt, Snowflake, BigQuery | adzuna | [Apply](https://www.adzuna.in/details/6019247291?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 11:03 PM | Mid-level Data Engineer ID97634 | AgileEngine | Chinchwad, Pune | Not specified | Not specified | SQL, Python, Spark, Airflow, dbt, Snowflake, BigQuery | adzuna | [Apply](https://www.adzuna.in/details/6019247281?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 11:03 PM | Mid-level Data Engineer ID97634 | AgileEngine | Karjat, Raigad | Not specified | Not specified | SQL, Python, Spark, Airflow, dbt, Snowflake, BigQuery | adzuna | [Apply](https://www.adzuna.in/details/6019247283?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 11:03 PM | Mid-level Data Engineer ID97634 | AgileEngine | Bassein, Thane | Not specified | Not specified | SQL, Python, Spark, Airflow, dbt, Snowflake, BigQuery | adzuna | [Apply](https://www.adzuna.in/details/6019247273?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 11:03 PM | Mid-level Data Engineer ID97634 | AgileEngine | Malad, Baramati | Not specified | Not specified | SQL, Python, Spark, Airflow, dbt, Snowflake, BigQuery | adzuna | [Apply](https://www.adzuna.in/details/6019247271?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 06:03 PM | CoffeeBeans - L2 Data Engineer | CoffeeBeans | Bangalore, Karnataka | Hybrid | 3+ yrs |  | adzuna | [Apply](https://www.adzuna.in/details/6018755666?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 06:03 PM | Data Engineer-Senior II-3 | FedEx GCS | Chennai, Tamil Nadu | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6018755528?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 06:03 PM | AppSierra Solutions - Senior Data Engineer | AppSierra | India | Not specified | Not specified | SQL, Python, Databricks, AWS | adzuna | [Apply](https://www.adzuna.in/details/6018755441?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 06:03 PM | Snowflake Data Engineer (dbt, Python, SQL) | algoleap | Bangalore, Karnataka | Not specified | Not specified | SQL, Python, dbt, Snowflake, Hadoop | adzuna | [Apply](https://www.adzuna.in/details/6018755520?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 06:03 PM | Senior Data Engineer | Ascentt | Pune, Maharashtra | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6018755386?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 04:33 PM | Data Engineer - Python (Programming Language) | Trigent Software Private Limited | India | Not specified | Not specified | Python | adzuna | [Apply](https://www.adzuna.in/details/6018706646?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:45 PM | Data Engineer | Accenture | India | Not specified | Not specified | Snowflake | adzuna | [Apply](https://www.adzuna.in/details/6018613054?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:45 PM | Data Engineer | Accenture | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6018612574?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:44 PM | Azure Data Platform Site Reliability Engineer (SRE) | Rapid Circle | Pune, Maharashtra | Not specified | Not specified | Azure | adzuna | [Apply](https://www.adzuna.in/details/6018611822?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:39 PM | Sr Data Engineer - Data Modeler | Southwest Airlines | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6018607332?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:34 PM | Sr. Data Engineer 4B | Genpact | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6018598290?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:32 PM | DE&A - Core - Cloud Data Engineering - Databricks | Zensar Technologies | Pune, Maharashtra | Not specified | Not specified | Spark, Databricks, Azure | adzuna | [Apply](https://www.adzuna.in/details/6018596151?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:32 PM | Data Engineering Specialist | Goodyear | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6018596016?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:32 PM | Associate Data Engineer | Dow Chemical | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6018595606?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:32 PM | Data Engineer 4A | Genpact | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6018595591?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:31 PM | Analytics Engineer III | Levi Strauss | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6018594652?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:31 PM | Sr Data Engineer | Southwest Airlines | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6018594242?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:29 PM | Data Platform Engineer | Accenture | India | Not specified | Not specified | Snowflake | adzuna | [Apply](https://www.adzuna.in/details/6018592990?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:29 PM | Sr. Data Engineer | Mondelēz International | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6018592811?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:29 PM | Data Engineer | Accenture | India | Not specified | Not specified | SQL, Python, BigQuery | adzuna | [Apply](https://www.adzuna.in/details/6018592206?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:28 PM | Data Engineer | Accenture | India | Not specified | Not specified | SQL, Python, BigQuery | adzuna | [Apply](https://www.adzuna.in/details/6018591750?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:26 PM | Sr. Data Engineer 4B | Genpact | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6018589479?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:19 PM | Data Engineer II - Contractual, XB Davengers | Amazon | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6018579161?utm_medium=api&utm_source=354e2fff) |
+| Dec 23, 02:18 PM | Sr. Data Engineer | Avantor | India | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6018576738?utm_medium=api&utm_source=354e2fff) |
 | Dec 23, 07:00 AM | Senior Data Engineer (Senior Business Analyst) | NielsenIQ | Pune, MH, India | Not specified | Not specified | SQL | smartrecruiters | [Apply](https://jobs.smartrecruiters.com/NielsenIQ/744000168764727-senior-data-engineer-senior-business-analyst-) |
 | Dec 23, 06:35 AM | Data Engineer (Azure, SQL, PYTHON, POWER BI, POWER QUERY) | NielsenIQ | Pune, MH, India | Not specified | 4+ yrs | SQL, Python, Azure | smartrecruiters | [Apply](https://jobs.smartrecruiters.com/NielsenIQ/744000168760009-data-engineer-azure-sql-python-power-bi-power-query-) |
 | Dec 23, 04:51 AM | Sr. Data Engineer | Mondelez International | Mumbai, Maharashtra | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.in/details/6017994820?utm_medium=api&utm_source=354e2fff) |
