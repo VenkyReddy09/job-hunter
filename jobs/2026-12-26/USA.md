@@ -1,9 +1,11 @@
 # USA: data jobs found on 2026-12-26
 
-**49 jobs** · newest first · times in America/Los_Angeles
+**51 jobs** · newest first · times in America/Los_Angeles
 
 | Posted | Title | Company | Location | Work Type | Experience | Skills | Source | Apply |
 |---|---|---|---|---|---|---|---|---|
+| Dec 26, 05:32 AM | Data Engineer-Data Integration | IBM | Highland Park, Dallas | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/land/ad/6022070222?se=IlbdZ3UB8hGZYdK6z4Ms1g&utm_medium=api&utm_source=354e2fff&v=1FC3E4E2FA718DF397E7080BFF4EDB8113D5E993) |
+| Dec 26, 05:30 AM | IC Data Engineer (Intelligence Center) | The MITRE Corporation | Pimmit, Fairfax County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/land/ad/6022068985?se=IlbdZ3UB8hGZYdK6z4Ms1g&utm_medium=api&utm_source=354e2fff&v=BB4AE38726010A694017960DC7A15774F31AE5E2) |
 | Dec 26, 04:00 AM | Senior AI Data Engineer - GPSC Insights Engineering | General Motors | Tarrytown, Travis County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6021976316?utm_medium=api&utm_source=354e2fff) |
 | Dec 26, 04:00 AM | Senior Data Engineer | General Motors | Tarrytown, Travis County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6021976314?utm_medium=api&utm_source=354e2fff) |
 | Dec 26, 04:00 AM | Senior Data Engineer | General Motors | Tarrytown, Travis County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6021976299?utm_medium=api&utm_source=354e2fff) |
