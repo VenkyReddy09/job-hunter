@@ -1,5 +1,50 @@
 # USA: data jobs found on 2026-12-31
 
-**0 jobs** · newest first · times in America/Los_Angeles
+**44 jobs** · newest first · times in America/Los_Angeles
 
-_No new jobs yet. The scraper runs every hour._
+| Posted | Title | Company | Location | Work Type | Experience | Skills | Source | Apply |
+|---|---|---|---|---|---|---|---|---|
+| Dec 31, 04:25 AM | ETL Database Developer | John R White Company Incorporated | Birmingham, Jefferson County | Not specified | Not specified | SQL, Python | adzuna | [Apply](https://www.adzuna.com/land/ad/6026676970?se=ciGKhkkF8hG9v_p9ITC3vQ&utm_medium=api&utm_source=354e2fff&v=81785BDB13D88684F1B82AEE430A1498442D1EF5) |
+| Dec 31, 03:41 AM | Advanced Process Analytics Data Engineer (Contract) | Atrium Works | South Boston, Suffolk County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026627678?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:53 AM | Data Engineer | Swish Analytics | North Beach, San Francisco | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026580698?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:43 AM | Data Engineer | Swift | Herndon, Fairfax County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026574684?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:35 AM | Management Consultant - Data Engineer | IBM | Grandview Heights, Franklin County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026560424?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:34 AM | Management Consultant - Data Engineer | IBM | Durham, Durham County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026558444?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:33 AM | Management Consultant - Data Engineer | IBM | Yorktown, Westchester County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026556740?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:33 AM | Management Consultant - Data Engineer | IBM | Hubbell Cors, Delaware County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026556737?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:33 AM | Management Consultant - Data Engineer | IBM | Atlanta, Fulton County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026555419?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:33 AM | Data Engineer (Business Information Developer Consultant Senior) | Elevance Health | Illinois Medical District, Chicago | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026554577?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:32 AM | Management Consultant - Data Engineer | IBM | International, King County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026553599?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:32 AM | Senior Data Engineer | CGI Technologies and Solutions, Inc. | Upper Marlboro, Prince George's County | Not specified | Not specified | AWS | adzuna | [Apply](https://www.adzuna.com/details/6026553532?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:32 AM | Management Consultant - Data Engineer | IBM | Cedar, Cole County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026552888?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:32 AM | Management Consultant - Data Engineer | IBM | Kansas City, Jackson County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026552890?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:32 AM | Management Consultant - Data Engineer | IBM | Raritan, Somerset County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026552192?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:32 AM | Management Consultant - Data Engineer | IBM | Tyler Park, Hudson County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026552193?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:31 AM | Management Consultant - Data Engineer | IBM | Boston, Suffolk County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026550808?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:30 AM | Management Consultant - Data Engineer | IBM | Williams, Tulsa County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026549289?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:30 AM | Data Engineer II, Prime Air | Amazon | International, King County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026549110?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:29 AM | Management Consultant - Data Engineer | IBM | William Penn Annex East, Philadelphia County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026548348?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:29 AM | Management Consultant - Data Engineer | IBM | Minneapolis, Hennepin County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026547535?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:28 AM | Management Consultant - Data Engineer | IBM | Keyser, Mineral County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026545898?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:28 AM | Management Consultant - Data Engineer | IBM | South Norwalk, Fairfield County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026545884?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:26 AM | Data Engineer- Supply Chain (Remote) | Cisco | Portland, Multnomah County | Remote | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026542971?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:25 AM | Management Consultant - Data Engineer | IBM | Boise, Ada County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026541768?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:23 AM | Management Consultant - Data Engineer | IBM | Glendale, Denver | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026537626?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:23 AM | Data Engineer, Users and Products Engineering | Google | Eldorado Springs, Boulder County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026536656?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:23 AM | Data Engineer, Users and Products Engineering | Google | Eldorado Springs, Boulder County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026536620?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:03 AM | Sr Data Engineer (Top Secret Clearance Required) | i3 | Chantilly, Fairfax County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026516661?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:02 AM | Management Consultant - Data Engineer | IBM | Capitola, Santa Cruz County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026516120?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:02 AM | Management Consultant - Data Engineer | IBM | Holy, Santa Clara County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026516122?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:02 AM | Management Consultant - Data Engineer | IBM | Santa Monica, Los Angeles County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026516124?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:02 AM | Management Consultant - Data Engineer | IBM | Pico Heights, Los Angeles County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026516123?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:02 AM | Management Consultant - Data Engineer | IBM | SoMa, San Francisco | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026516121?utm_medium=api&utm_source=354e2fff) |
+| Dec 31, 12:02 AM | Management Consultant - Data Engineer | IBM | Campbell, Santa Clara County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026516125?utm_medium=api&utm_source=354e2fff) |
+| Dec 30, 10:56 PM | Sr ETL Developer | SRI Tech | Dallas, Texas | Not specified | Not specified | Azure | adzuna | [Apply](https://www.adzuna.com/details/6026457767?utm_medium=api&utm_source=354e2fff) |
+| Dec 30, 09:48 PM | Analytics Engineer | CareATC | Tulsa, Tulsa County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026388740?utm_medium=api&utm_source=354e2fff) |
+| Dec 30, 06:03 PM | Senior Data Engineer / DevSecOps - Navy Data Analytics Program (Norfolk, VA) | Triumph Enterprises, Inc. | Norfolk, Norfolk City | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026228556?utm_medium=api&utm_source=354e2fff) |
+| Dec 30, 05:16 PM | Senior Analytics Engineer- CuraScript -Hybrid | Cigna Group | Tempe, Maricopa County | Hybrid | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026137745?utm_medium=api&utm_source=354e2fff) |
+| Dec 30, 05:02 PM | Spatial ETL and Database Developer | Jobgether | Tennessee, Drew County | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026133943?utm_medium=api&utm_source=354e2fff) |
+| Dec 30, 04:56 PM | ETL Developer | Bright Vision Technologies | Walnut Bend, Houston | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6026132299?utm_medium=api&utm_source=354e2fff) |
+| Dec 30, 12:35 AM | Spatial ETL and Database Developer | SAIC | US | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6025680470?utm_medium=api&utm_source=354e2fff) |
+| Dec 30, 12:24 AM | Data Engineer - Predictive Analytics -26-32128 | US Tech Solutions | North Palm Beach, Palm Beach County | Not specified | Not specified | SQL, Python, Databricks | adzuna | [Apply](https://www.adzuna.com/details/6025648065?utm_medium=api&utm_source=354e2fff) |
+| Dec 29, 10:13 PM | Data Analytics Engineer | Seminole Hard Rock Support Services | US | Not specified | Not specified |  | adzuna | [Apply](https://www.adzuna.com/details/6025509152?utm_medium=api&utm_source=354e2fff) |
